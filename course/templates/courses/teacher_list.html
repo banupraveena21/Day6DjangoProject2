@@ -1,0 +1,11 @@
+{% extends 'courses/base.html' %}
+{% block content %}
+<h1>Teachers</h1>
+<ul class="list-group">
+  {% for teacher in teachers %}
+    <li class="list-group-item">
+      <a href="{% url 'teacher_detail' teacher.id %}">{{ teacher.name }}</a>
+    </li>
+  {% endfor %}
+</ul>
+{% endblock %}
